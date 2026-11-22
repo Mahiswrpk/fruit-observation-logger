@@ -1,0 +1,30 @@
+# Python
+backend/__pycache__/
+backend/**/__pycache__/
+backend/.venv/
+backend/venv/
+*.pyc
+
+# Node / frontend
+frontend/node_modules/
+frontend/dist/
+
+# Tauri / Rust
+src-tauri/target/
+
+# Research data — never commit captured observations
+data/
+!data/.gitkeep
+
+# App secrets / local config
+backend/app_state/
+*.env
+.env.local
+google_drive_token.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+*.log
